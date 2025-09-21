@@ -1,0 +1,132 @@
+/* styles.css - минимально приятный UI */
+* {
+    box-sizing: border-box
+}
+
+body {
+    font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    background: linear-gradient(180deg, #f5f7fb, #eef2f7);
+    margin: 0;
+    padding: 24px
+}
+
+#app {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(20, 30, 60, 0.08);
+    overflow: hidden
+}
+
+.header {
+    padding: 18px 22px;
+    border-bottom: 1px solid #eef2f5;
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+}
+
+.header h1 {
+    font-size: 18px;
+    margin: 0
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 16px;
+    padding: 18px
+}
+
+.panel {
+    background: #fafbfd;
+    border-radius: 10px;
+    padding: 12px;
+    height: 72vh;
+    overflow: auto
+}
+
+.channel-list .channel {
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 8px
+}
+
+.channel-list .channel:hover {
+    background: #eef6ff
+}
+
+.channel-list .active {
+    background: #e2f0ff
+}
+
+.controls {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px
+}
+
+.input,
+.btn {
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid #d9e6f7;
+    background: #fff
+}
+
+.btn {
+    cursor: pointer
+}
+
+.chat {
+    display: flex;
+    flex-direction: column;
+    height: 100%
+}
+
+.messages {
+    flex: 1;
+    overflow: auto;
+    padding: 8px
+}
+
+.message {
+    margin-bottom: 8px;
+    padding: 8px;
+    border-radius: 8px;
+    background: #f6f9ff
+}
+
+.message .meta {
+    font-size: 12px;
+    color: #637381
+}
+
+.footer {
+    display: flex;
+    gap: 8px;
+    padding-top: 8px
+}
+
+.participants {
+    margin-top: 12px;
+    font-size: 13px
+}
+
+.kick-btn {
+    font-size: 12px;
+    padding: 4px 6px
+}
+
+.small {
+    font-size: 12px;
+    color: #68748a
+}
+
+.search-box {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 10px
+}
